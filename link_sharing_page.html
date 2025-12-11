@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links für unsere Klasse</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2em;
+        }
+        
+        .link-button {
+            display: block;
+            width: 100%;
+            padding: 20px;
+            margin: 15px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .link-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .link-button:active {
+            transform: translateY(-1px);
+        }
+        
+        .description {
+            color: #666;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+        
+        .emoji {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Unsere Übungen</h1>
+        <p class="description">Klicke einfach auf einen Button, um zur Übung zu gelangen!</p>
+        
+        <a href="https://learningapps.org/watch?v=p8hqgvehj25" class="link-button" target="_blank">
+            <span class="emoji">🎯</span>Übung 1 - Ordne zu!
+        </a>
+        
+        <a href="https://learningapps.org/watch?v=pjf2yrye325" class="link-button" target="_blank">
+            <span class="emoji">🧩</span>Übung 2 - Memory
+        </a>
+        
+        <a href="https://wordwall.net/de/resource/102386623" class="link-button" target="_blank">
+            <span class="emoji">✏️</span>Übung 3 - Satzpuzzle
+        </a>
+        
+    </div>
+</body>
+</html>
